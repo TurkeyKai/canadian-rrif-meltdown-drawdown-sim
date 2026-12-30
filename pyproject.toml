@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "canadian-rrif-meltdown-drawdown-sim"
+version = "1.0.0"
+description = "Zero-dependency Canadian RRSP/RRIF meltdown, OAS clawback & estate tax simulator with LM Studio."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Kai Teng (TurkeyKai)"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]
